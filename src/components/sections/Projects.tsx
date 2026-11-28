@@ -26,7 +26,7 @@ export default function Projects() {
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {p.stack.slice(0, 3).map((s) => (
-                      <span key={s} className="border border-[#141414] px-2 py-0.5 font-mono text-[10.5px] font-bold uppercase">{s}</span>
+                      <span key={s} className="border border-[#141414] px-2 py-0.5 font-mono text-[11px] font-bold uppercase">{s}</span>
                     ))}
                   </div>
                   <span className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.14em] text-[#141414] group-hover:text-[#CA484A]">
