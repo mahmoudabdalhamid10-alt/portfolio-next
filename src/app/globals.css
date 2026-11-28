@@ -28,6 +28,7 @@ body::-webkit-scrollbar {
 }
 
 html {
+  scroll-padding-top: 6rem;
   background: var(--paper);
 }
 
