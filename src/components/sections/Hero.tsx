@@ -14,12 +14,12 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 w-full grid flex-1 items-center gap-8 sm:gap-10 lg:gap-12 pt-8 sm:pt-12 pb-24 sm:pb-20 lg:py-6 lg:grid-cols-12">
         <div className="order-2 lg:order-1 lg:col-span-7 flex flex-col justify-center">
           <Reveal>
-            <span className="inline-block px-3 py-1 text-[11px] sm:text-xs font-black uppercase tracking-widest bg-[#CA484A] text-white border-2 border-[#343630] shadow-[2px_2px_0px_#343630]">
+            <span className="inline-block px-3 py-1 text-xs font-black uppercase tracking-wider sm:tracking-widest bg-[#CA484A] text-white border-2 border-[#343630] shadow-[2px_2px_0px_#343630]">
               Open to ML &amp; data internships
             </span>
           </Reveal>
           <Reveal delay={0.08}>
-            <h1 className="font-serif mt-4 sm:mt-6 text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-black leading-[0.92] sm:leading-[0.9] tracking-tight text-[#343630] uppercase wrap-break-word">
+            <h1 className="font-serif mt-4 sm:mt-6 text-[2.6rem] min-[400px]:text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-black leading-[0.92] sm:leading-[0.9] tracking-tight text-[#343630] uppercase wrap-break-word">
               Mahmoud<br />Abdel Hamid
             </h1>
           </Reveal>
@@ -62,7 +62,7 @@ export default function Hero() {
               <div className="absolute -bottom-3 -right-3 sm:-bottom-4 sm:-right-4 w-14 h-14 sm:w-24 sm:h-24 bg-[#ca484ad2] border border-[#343630] -rotate-3 z-10" />
               <div className="absolute -bottom-4 right-2 sm:right-4 z-20 flex items-center gap-2 bg-[#141414] px-4 py-2 text-white shadow-sm whitespace-nowrap">
                 <MapPin size={13} strokeWidth={2.2} className="shrink-0" />
-                <span className="font-mono text-[10px] sm:text-[11px] font-bold tracking-[0.16em] uppercase">Sohag, Egypt</span>
+                <span className="font-mono text-[11px] font-bold tracking-[0.14em] uppercase">Sohag, Egypt</span>
               </div>
             </div>
           </Reveal>
