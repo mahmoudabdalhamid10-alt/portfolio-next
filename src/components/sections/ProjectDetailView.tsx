@@ -15,8 +15,8 @@ export default function ProjectDetailView({ project: p, prev, next }: { project:
 
         <div className="mt-6 flex flex-wrap gap-3">
           {p.links.map((l) => (
-            <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-2 border-[#141414] bg-[#141414] px-5 py-3 text-xs font-black uppercase tracking-[0.14em] text-white shadow-[3px_3px_0px_#CA484A] transition-all hover:-translate-x-0.5 hover:-translate-y-0.5">
-              {l.label} <ExternalLink size={14} />
+            <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border-2 border-[#141414] bg-[#141414] px-5 py-3 text-xs font-black uppercase tracking-[0.14em] text-white! shadow-[3px_3px_0px_#CA484A] transition-all hover:-translate-x-0.5 hover:-translate-y-0.5">
+              <span className="text-white!">{l.label}</span> <ExternalLink size={14} />
             </a>
           ))}
         </div>
