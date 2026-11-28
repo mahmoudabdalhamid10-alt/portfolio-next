@@ -1,0 +1,10 @@
+node_modules/
+.next/
+dist/
+docprofile
+note
+mdstyle.css
+.env*.local
+.env
+
+portfile.md
