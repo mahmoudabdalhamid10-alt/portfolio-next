@@ -6,11 +6,11 @@ export default function ProjectDetailView({ project: p, prev, next }: { project:
   return (
     <main className="site-shell">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-12 py-10 sm:py-16">
-        <Link href="/#projects" className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-[#141414] hover:text-[#CA484A]">
+        <Link href="/#projects" className="inline-flex min-h-11 items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-[#141414] hover:text-[#CA484A]">
           <ArrowLeft size={14} /> All projects
         </Link>
 
-        <h1 className="font-serif mt-6 text-5xl sm:text-6xl lg:text-7xl font-black leading-[0.95] tracking-tight">{p.name}</h1>
+        <h1 className="font-serif mt-6 text-4xl min-[400px]:text-5xl sm:text-6xl lg:text-7xl wrap-break-word font-black leading-[0.95] tracking-tight">{p.name}</h1>
         <p className="mt-4 max-w-2xl text-lg text-[#575650]">{p.tag}</p>
 
         <div className="mt-6 flex flex-wrap gap-3">
@@ -59,10 +59,10 @@ export default function ProjectDetailView({ project: p, prev, next }: { project:
         </div>
 
         <div className="mt-16 grid gap-4 border-t-2 border-[#141414] pt-8 sm:grid-cols-2">
-          <Link href={`/projects/${prev.slug}/`} className="flex items-center gap-3 font-serif text-xl font-black hover:text-[#CA484A]">
+          <Link href={`/projects/${prev.slug}/`} className="flex min-h-11 items-center gap-3 font-serif text-xl font-black hover:text-[#CA484A]">
             <ArrowLeft size={18} /> {prev.name}
           </Link>
-          <Link href={`/projects/${next.slug}/`} className="flex items-center justify-start gap-3 font-serif text-xl font-black hover:text-[#CA484A] sm:justify-end">
+          <Link href={`/projects/${next.slug}/`} className="flex min-h-11 items-center justify-start gap-3 font-serif text-xl font-black hover:text-[#CA484A] sm:justify-end">
             {next.name} <ArrowRight size={18} />
           </Link>
         </div>
