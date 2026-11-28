@@ -11,7 +11,7 @@ export default function Statistics() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7 items-stretch">
           {stats.map((stat, index) => (
             <Reveal key={stat.label} delay={index * 0.07} className="h-full">
-              <article className="group relative h-full min-h-52 border-2 border-[#141414] bg-white p-7 text-center flex flex-col justify-center items-center transition-all duration-300 hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[7px_7px_0px_#141414] cursor-default">
+              <article className="group relative h-full min-h-40 sm:min-h-52 border-2 border-[#141414] bg-white p-7 text-center flex flex-col justify-center items-center transition-all duration-300 hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[7px_7px_0px_#141414] cursor-default">
                 <div className="font-serif text-5xl lg:text-6xl font-black text-[#141414] tracking-tight mb-3">
                   <Counter value={stat.value} suffix={stat.suffix} />
                 </div>
