@@ -1,0 +1,32 @@
+import SectionTitle from "@/components/ui/SectionTitle";
+import Reveal from "@/components/ui/Reveal";
+import { openSource } from "@/data/links";
+
+const badge: Record<string, string> = {
+  MERGED: "bg-[#CA484A] text-white",
+  OPEN: "bg-[#06D0BA] text-[#141414]",
+  CLOSED: "bg-[#E4E1D6] text-[#141414]",
+};
+
+export default function OpenSource() {
+  return (
+    <section className="section-shell" id="open-source">
+      <div className="section-wrap">
+        <SectionTitle eyebrow="Open source" title="Contributions" description="Small, tested fixes to libraries used in real machine-learning work." />
+        <div className="mx-auto mt-12 grid max-w-4xl gap-5">
+          {openSource.map((o, i) => (
+            <Reveal key={o.title} delay={i * 0.06}>
+              <a href={o.url} target="_blank" rel="noreferrer" className="flex flex-col gap-3 border-2 border-[#141414] bg-white p-6 shadow-[4px_4px_0px_#141414] transition-all hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[7px_7px_0px_#141414] sm:flex-row sm:items-start">
+                <span className={`w-fit border-2 border-[#141414] px-3 py-1 font-mono text-[11px] font-black tracking-widest ${badge[o.status]}`}>{o.status}</span>
+                <div>
+                  <h3 className="font-serif text-xl font-black">{o.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-[#575650]">{o.text}</p>
+                </div>
+              </a>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
