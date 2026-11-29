@@ -57,6 +57,49 @@ export const projects: Project[] = [
     ]
   },
   {
+    "slug": "amun",
+    "cat": "team data",
+    "name": "Amun",
+    "tag": "A deep-space mission designer for the NASA Space Apps Challenge, Cairo 2026",
+    "summary": "Team AMUN's mission designer: eleven engineering steps from target selection to a graded debrief, with mass, power, delta-v, communications and budget coupled in one model. It runs fully in the browser and offline. My part on the team was the data side: curating and verifying the NASA planetary datasets (JPL Horizons, SBDB) and keeping the offline reference snapshots and schemas consistent.",
+    "metrics": [
+      {
+        "value": "11",
+        "label": "engineering steps"
+      },
+      {
+        "value": "12",
+        "label": "JPL-benchmarked targets"
+      },
+      {
+        "value": "5",
+        "label": "coupled physics engines"
+      }
+    ],
+    "bullets": [
+      "Mass, power, delta-v, comms and budget solved together, so one change shows up as cost in another panel.",
+      "Runs client-side and offline, with NASA datasets snapshotted locally.",
+      "Story campaign set in a 2041 to 2051 archive, in Arabic and English."
+    ],
+    "note": "A team project, not solo work: the app is AMUN's, built with Omar Mohammed Etman on the flight-dynamics engine, and the repository README credits each member's role. Hackathon prototype, not an operational mission-design tool.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "NASA open data"
+    ],
+    "links": [
+      {
+        "label": "Live app",
+        "url": "https://amun-seven.vercel.app"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mahmoudabdalhamid10-alt/amun"
+      }
+    ]
+  },
+  {
     "slug": "plant-doctor",
     "cat": "ml web",
     "name": "Plant Doctor",
