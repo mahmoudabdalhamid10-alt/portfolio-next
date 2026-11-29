@@ -8,6 +8,7 @@ import { photo } from "@/data/photo";
 import { links } from "@/data/links";
 import { ui } from "@/data/i18n";
 import { useLang } from "@/lib/lang";
+import BidiText from "@/components/ui/BidiText";
 
 const btn = "inline-flex items-center justify-center gap-3 border-2 border-[#141414] px-7 py-3.5 sm:px-8 sm:py-4 text-xs sm:text-sm font-black uppercase tracking-[0.14em] shadow-[3px_3px_0px_#141414] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#141414] cursor-pointer";
 
@@ -25,7 +26,7 @@ export default function Hero() {
             </span>
           </Reveal>
           <Reveal delay={0.08}>
-            <h1 className="font-serif mt-4 sm:mt-6 text-[2.6rem] min-[400px]:text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-black leading-[0.92] sm:leading-[0.9] tracking-tight text-[#343630] uppercase wrap-break-word">
+            <h1 className="hero-title font-serif mt-4 sm:mt-6 text-[2.6rem] min-[400px]:text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-black leading-[0.92] sm:leading-[0.9] tracking-tight text-[#343630] uppercase wrap-break-word">
               {pick(ui.hero.firstName.en, ui.hero.firstName.ar)}<br />{pick(ui.hero.lastName.en, ui.hero.lastName.ar)}
             </h1>
           </Reveal>
@@ -37,7 +38,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={0.22}>
             <p className="mt-4 sm:mt-6 max-w-lg text-sm sm:text-base leading-relaxed text-[#575650]">
-              {pick(ui.hero.lead.en, ui.hero.lead.ar)}
+              <BidiText text={pick(ui.hero.lead.en, ui.hero.lead.ar)} />
             </p>
           </Reveal>
           <Reveal delay={0.28}>

@@ -863,3 +863,19 @@ html[dir="rtl"] .section-tag {
 html[dir="rtl"] .section-tag {
   padding: 8px 14px 7px;
 }
+
+/* Arabic display headings: Cairo runs wider than the Latin serif, so step it down. */
+html[dir="rtl"] .hero-title {
+  font-size: clamp(2.1rem, 6.4vw, 3.6rem);
+  line-height: 1.22;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .display-font {
+  font-size: clamp(2rem, 4.6vw, 3rem);
+  line-height: 1.2;
+}
+
+html[dir="rtl"] .section-tag {
+  font-size: 12px;
+}

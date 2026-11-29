@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 import type { Project } from "@/data/projects";
 import { ui } from "@/data/i18n";
 import { useLang } from "@/lib/lang";
+import BidiText from "@/components/ui/BidiText";
 
 export default function ProjectDetailView({ project: p, prev, next }: { project: Project; prev: Project; next: Project }) {
   const { lang, pick } = useLang();
@@ -18,7 +19,7 @@ export default function ProjectDetailView({ project: p, prev, next }: { project:
         </Link>
 
         <h1 className="font-serif mt-6 text-4xl min-[400px]:text-5xl sm:text-6xl lg:text-7xl wrap-break-word font-black leading-[0.95] tracking-tight">{p.name}</h1>
-        <p className="mt-4 max-w-2xl text-lg text-[#575650]">{pick(p.tag, p.ar.tag)}</p>
+        <p className="mt-4 max-w-2xl text-lg text-[#575650]"><BidiText text={pick(p.tag, p.ar.tag)} /></p>
 
         <div className="mt-6 flex flex-wrap gap-3">
           {p.links.map((l) => (
@@ -40,19 +41,19 @@ export default function ProjectDetailView({ project: p, prev, next }: { project:
         <div className="mt-14 grid gap-10 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <h2 className="font-serif text-3xl font-black">{pick(ui.detail.whatItIs.en, ui.detail.whatItIs.ar)}</h2>
-            <p className="mt-3 leading-7 text-[#575650]">{pick(p.summary, p.ar.summary)}</p>
+            <p className="mt-3 leading-7 text-[#575650]"><BidiText text={pick(p.summary, p.ar.summary)} /></p>
             <h2 className="font-serif mt-10 text-3xl font-black">{pick(ui.detail.whatIBuilt.en, ui.detail.whatIBuilt.ar)}</h2>
             <ul className="mt-3 space-y-3">
               {bullets.map((b) => (
                 <li key={b} className="flex gap-3 leading-7 text-[#575650]">
                   <span className="mt-3 h-2 w-2 shrink-0 bg-[#CA484A]" />
-                  {b}
+                  <BidiText text={b} />
                 </li>
               ))}
             </ul>
             <div className="mt-10 border-2 border-[#141414] bg-[#F6F0DC] p-6 shadow-[4px_4px_0px_#141414]">
               <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#CA484A]">{pick(ui.detail.honestReading.en, ui.detail.honestReading.ar)}</p>
-              <p className="mt-2 leading-7 text-[#141414]">{pick(p.note, p.ar.note)}</p>
+              <p className="mt-2 leading-7 text-[#141414]"><BidiText text={pick(p.note, p.ar.note)} /></p>
             </div>
           </div>
           <aside>

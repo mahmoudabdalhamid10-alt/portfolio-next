@@ -4,6 +4,7 @@ import Reveal from "@/components/ui/Reveal";
 import Counter from "@/components/ui/Counter";
 import { stats } from "@/data/stats";
 import { useLang } from "@/lib/lang";
+import BidiText from "@/components/ui/BidiText";
 
 export default function Statistics() {
   const { pick } = useLang();
@@ -19,7 +20,7 @@ export default function Statistics() {
                   <Counter value={stat.value} suffix={stat.suffix} />
                 </div>
                 <h3 className="text-[15px] font-extrabold text-[#141414] tracking-tight mb-2 uppercase">{pick(stat.label.en, stat.label.ar)}</h3>
-                <p className="text-xs sm:text-sm text-[#73726C] leading-relaxed max-w-52 font-normal">{pick(stat.description.en, stat.description.ar)}</p>
+                <p className="text-xs sm:text-sm text-[#73726C] leading-relaxed max-w-52 font-normal"><BidiText text={pick(stat.description.en, stat.description.ar)} /></p>
               </article>
             </Reveal>
           ))}

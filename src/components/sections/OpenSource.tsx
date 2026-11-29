@@ -5,6 +5,7 @@ import Reveal from "@/components/ui/Reveal";
 import { openSource } from "@/data/links";
 import { ui } from "@/data/i18n";
 import { useLang } from "@/lib/lang";
+import BidiText from "@/components/ui/BidiText";
 
 const badge: Record<string, string> = {
   MERGED: "bg-[#CA484A] text-white",
@@ -30,7 +31,7 @@ export default function OpenSource() {
                 <span className={`w-fit border-2 border-[#141414] px-3 py-1 font-mono text-[11px] font-black tracking-widest ${badge[o.status]}`}>{o.status}</span>
                 <div>
                   <h3 className="font-serif text-xl font-black">{o.title}</h3>
-                  <p className="mt-1 text-sm leading-6 text-[#575650]">{pick(o.text.en, o.text.ar)}</p>
+                  <p className="mt-1 text-sm leading-6 text-[#575650]"><BidiText text={pick(o.text.en, o.text.ar)} /></p>
                 </div>
               </a>
             </Reveal>

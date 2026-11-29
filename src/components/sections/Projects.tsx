@@ -7,6 +7,7 @@ import Reveal from "@/components/ui/Reveal";
 import { projects } from "@/data/projects";
 import { ui } from "@/data/i18n";
 import { useLang } from "@/lib/lang";
+import BidiText from "@/components/ui/BidiText";
 
 const tints = ["#F4EEEC", "#E8F4F1", "#F6F0DC", "#ECE9F6", "#E9F0F8", "#F7E9E9", "#EAF3E4"];
 
@@ -29,7 +30,7 @@ export default function Projects() {
                   <span className="font-serif text-3xl font-black leading-none text-[#141414]">{p.name}</span>
                 </div>
                 <div className="flex flex-1 flex-col gap-4 p-5">
-                  <p className="text-sm leading-relaxed text-[#575650]">{pick(p.tag, p.ar.tag)}</p>
+                  <p className="text-sm leading-relaxed text-[#575650]"><BidiText text={pick(p.tag, p.ar.tag)} /></p>
                   <div className="mt-auto flex items-baseline gap-2 border-t border-dashed border-[#141414]/30 pt-4">
                     <span className="font-serif text-2xl font-black text-[#CA484A]">{p.metrics[0].value}</span>
                     <span className="text-xs text-[#73726C]">{p.metrics[0].label}</span>
