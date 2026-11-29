@@ -1,16 +1,26 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Reveal from "@/components/ui/Reveal";
 import { projects } from "@/data/projects";
+import { ui } from "@/data/i18n";
+import { useLang } from "@/lib/lang";
 
 const tints = ["#F4EEEC", "#E8F4F1", "#F6F0DC", "#ECE9F6", "#E9F0F8", "#F7E9E9", "#EAF3E4"];
 
 export default function Projects() {
+  const { pick } = useLang();
+
   return (
     <section className="section-shell" id="projects">
       <div className="section-wrap">
-        <SectionTitle eyebrow="Work" title="Selected projects" description="Each page lists what was measured, what the numbers say, and what they do not." />
+        <SectionTitle
+          eyebrow={pick(ui.projects.eyebrow.en, ui.projects.eyebrow.ar)}
+          title={pick(ui.projects.title.en, ui.projects.title.ar)}
+          description={pick(ui.projects.description.en, ui.projects.description.ar)}
+        />
         <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((p, i) => (
             <Reveal key={p.slug} delay={(i % 3) * 0.06} className="h-full">
@@ -19,7 +29,7 @@ export default function Projects() {
                   <span className="font-serif text-3xl font-black leading-none text-[#141414]">{p.name}</span>
                 </div>
                 <div className="flex flex-1 flex-col gap-4 p-5">
-                  <p className="text-sm leading-relaxed text-[#575650]">{p.tag}</p>
+                  <p className="text-sm leading-relaxed text-[#575650]">{pick(p.tag, p.ar.tag)}</p>
                   <div className="mt-auto flex items-baseline gap-2 border-t border-dashed border-[#141414]/30 pt-4">
                     <span className="font-serif text-2xl font-black text-[#CA484A]">{p.metrics[0].value}</span>
                     <span className="text-xs text-[#73726C]">{p.metrics[0].label}</span>
@@ -30,7 +40,7 @@ export default function Projects() {
                     ))}
                   </div>
                   <span className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.14em] text-[#141414] group-hover:text-[#CA484A]">
-                    Read more <ArrowRight size={14} />
+                    {pick(ui.projects.readMore.en, ui.projects.readMore.ar)} <ArrowRight size={14} className="rtl:-scale-x-100" />
                   </span>
                 </div>
               </Link>

@@ -839,3 +839,27 @@ textarea {
 .bording {
   border: 2px solid red;
 }
+
+/* ---------- Arabic (RTL) ---------- */
+html[dir="rtl"] body {
+  font-family: var(--font-arabic), Arial, sans-serif;
+}
+
+html[dir="rtl"] .display-font,
+html[dir="rtl"] .font-serif {
+  font-family: var(--font-arabic), Georgia, serif;
+}
+
+/* Arabic script should not be letter-spaced, and has no uppercase forms. */
+html[dir="rtl"] * {
+  letter-spacing: 0 !important;
+}
+
+html[dir="rtl"] .uppercase,
+html[dir="rtl"] .section-tag {
+  text-transform: none;
+}
+
+html[dir="rtl"] .section-tag {
+  padding: 8px 14px 7px;
+}

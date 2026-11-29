@@ -1,6 +1,10 @@
+"use client";
+
 import SectionTitle from "@/components/ui/SectionTitle";
 import Reveal from "@/components/ui/Reveal";
 import { openSource } from "@/data/links";
+import { ui } from "@/data/i18n";
+import { useLang } from "@/lib/lang";
 
 const badge: Record<string, string> = {
   MERGED: "bg-[#CA484A] text-white",
@@ -9,10 +13,16 @@ const badge: Record<string, string> = {
 };
 
 export default function OpenSource() {
+  const { pick } = useLang();
+
   return (
     <section className="section-shell" id="open-source">
       <div className="section-wrap">
-        <SectionTitle eyebrow="Open source" title="Contributions" description="Small, tested fixes to libraries used in real machine-learning work." />
+        <SectionTitle
+          eyebrow={pick(ui.openSource.eyebrow.en, ui.openSource.eyebrow.ar)}
+          title={pick(ui.openSource.title.en, ui.openSource.title.ar)}
+          description={pick(ui.openSource.description.en, ui.openSource.description.ar)}
+        />
         <div className="mx-auto mt-12 grid max-w-4xl gap-5">
           {openSource.map((o, i) => (
             <Reveal key={o.title} delay={i * 0.06}>
@@ -20,7 +30,7 @@ export default function OpenSource() {
                 <span className={`w-fit border-2 border-[#141414] px-3 py-1 font-mono text-[11px] font-black tracking-widest ${badge[o.status]}`}>{o.status}</span>
                 <div>
                   <h3 className="font-serif text-xl font-black">{o.title}</h3>
-                  <p className="mt-1 text-sm leading-6 text-[#575650]">{o.text}</p>
+                  <p className="mt-1 text-sm leading-6 text-[#575650]">{pick(o.text.en, o.text.ar)}</p>
                 </div>
               </a>
             </Reveal>
