@@ -50,10 +50,6 @@ export const projects: Project[] = [
       {
         "label": "Live demo",
         "url": "https://sindbad.onrender.com"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/mahmoudabdalhamid10-alt/sindbad"
       }
     ],
     "ar": {
@@ -213,10 +209,6 @@ export const projects: Project[] = [
       {
         "label": "API docs",
         "url": "https://egypt-open-data-api.onrender.com/docs"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/mahmoudabdalhamid10-alt/egypt-open-data-api"
       }
     ],
     "ar": {
@@ -262,12 +254,7 @@ export const projects: Project[] = [
       "pandas",
       "pytest"
     ],
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/mahmoudabdalhamid10-alt/telco-churn-pipeline"
-      }
-    ],
+    "links": [],
     "ar": {
       "tag": "توقع فقدان العملاء مبني كقرار حقيقي",
       "summary": "توقع فقدان العملاء على بيانات IBM Telco العامة (7,043 عميلاً، 26.5% فقدان): بلا تسريب، واختيار نموذج صادق، واحتمالات معايَرة، وحد قرار مأخوذ من التكاليف.",
@@ -311,12 +298,7 @@ export const projects: Project[] = [
       "NumPy",
       "pytest"
     ],
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/mahmoudabdalhamid10-alt/timeseries-benchmark"
-      }
-    ],
+    "links": [],
     "ar": {
       "tag": "إقليدي مقابل DTW مقابل ROCKET على خمس مجموعات UCR",
       "summary": "مقياس مرجعي صغير قابل لإعادة الإنتاج لتصنيف السلاسل الزمنية وتجميعها. يقارن 1-NN الإقليدي وDTW مع مصنّف بنمط MiniRocket مكتوب من الصفر.",
@@ -360,12 +342,7 @@ export const projects: Project[] = [
       "Arabic NLP",
       "pandas"
     ],
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/mahmoudabdalhamid10-alt/masreyyat"
-      }
-    ],
+    "links": [],
     "ar": {
       "tag": "مشاعر العامية المصرية، مقاسة بصدق",
       "summary": "خط أساس لتحليل المشاعر مدرّب على مراجعات فنادق عربية ومُختبر على تغريدات بالعامية المصرية لم يرها من قبل. الفجوة بين الرقمين هي فكرة المشروع.",
@@ -413,10 +390,6 @@ export const projects: Project[] = [
       {
         "label": "Live demo",
         "url": "https://sahbi-assistant.mahmoudabdalhamid10.workers.dev/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/mahmoudabdalhamid10-alt/sahbi"
       }
     ],
     "ar": {
